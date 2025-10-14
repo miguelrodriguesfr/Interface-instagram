@@ -1,0 +1,148 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  height: 100%;
+  font-family: Arial, sans-serif;
+}
+
+/* Fundo gradiente fixo tipo Instagram */
+body {
+  background: linear-gradient(to right, #f58529, #dd2a7b, #8134af, #515bd4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+/* Container */
+.login-wrapper {
+  width: 100%;
+  max-width: 400px;
+  margin: 0 20px;
+}
+
+/* Cartão principal */
+.login-card {
+  background-color: white;
+  border-radius: 8px;
+  padding: 40px 30px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+/* Logo Instagram */
+.insta-logo {
+  display: block;
+  margin: 0 auto 30px auto;
+  width: 200px;
+  height: auto;
+}
+
+/* Campos do formulário */
+.login-form input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  font-size: 14px;
+  border: 1px solid #dbdbdb;
+  border-radius: 4px;
+  background-color: #fafafa;
+}
+
+/* Botão */
+.login-form button {
+  width: 100%;
+  padding: 12px;
+  background-color: #0095f6;
+  border: none;
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+.login-form button:hover {
+  background-color: #007ac1;
+}
+
+/* Esqueceu senha */
+.forgot {
+  margin-top: 15px;
+}
+
+.forgot a {
+  color: #00376b;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+/* Divisor "OU" */
+.dividir {
+  display: flex;
+  align-items: center;
+  margin: 20px 0;
+}
+
+.dividir span {
+  flex-grow: 1;
+  height: 1px;
+  background-color: #dbdbdb;
+}
+
+.dividir p {
+  margin: 0 10px;
+  font-size: 13px;
+  color: #8e8e8e;
+  font-weight: bold;
+}
+
+/* Login com Facebook */
+.fb-login a {
+  color: #385185;
+  font-size: 15px;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-flex;
+  align-items: center;
+}
+
+.fb-icon {
+  width: 30px;
+  height: 30px;
+  margin-right: 8px;
+}
+
+/* Criar conta */
+.signup-prompt {
+  margin-top: 20px;
+}
+
+.signup-prompt p {
+  font-size: 14px;
+  color: #262626;
+}
+
+.signup-prompt a {
+  color: #0095f6;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Responsivo */
+@media (max-width: 400px) {
+  .login-card {
+    padding: 30px 20px;
+  }
+
+  .insta-logo {
+    width: 140px;
+    margin-bottom: 20px;
+  }
+}
